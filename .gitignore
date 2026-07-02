@@ -1,0 +1,10 @@
+config/credentials.yaml
+__pycache__/
+*.pyc
+.env
+data/raw/
+data/processed/
+*.tif
+.ipynb_checkpoints/
+venv/
+.DS_Store
